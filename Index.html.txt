@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICMAS Abacus | Mental Arithmetic & Abacus Education for Children</title>
+  <meta name="description" content="ICMAS Abacus helps children unlock their mathematical potential through mental arithmetic and Abacus education — building calculation speed, concentration, memory and confidence.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+  <div class="loader">
+    <div class="loader-beads"><span></span><span></span><span></span></div>
+    <p>ICMAS ABACUS</p>
+  </div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo" aria-label="ICMAS Abacus home">
+        <img src="assets/img/logo.svg" alt="ICMAS Abacus logo">
+      </a>
+      <ul class="nav-links">
+<li><a href="index.html" class="active">Home</a></li><li><a href="about.html" class="">About Us</a></li><li><a href="courses.html" class="">Courses</a></li><li><a href="benefits.html" class="">Benefits</a></li><li><a href="gallery.html" class="">Gallery</a></li><li><a href="contact.html" class="">Contact Us</a></li>
+        <li class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Enroll Now</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-shape s1"></div>
+      <div class="hero-shape s2"></div>
+      <div class="hero-shape s3"></div>
+      <div class="hero-shape s4"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge"><i class="fas fa-star"></i> Abacus &amp; Mental Arithmetic Education</span>
+          <h1>Unlock Your Child's <span class="highlight">Mathematical Potential!</span></h1>
+          <p>Discover the power of Mental Arithmetic with ICMAS Abacus. Helping children develop calculation speed, concentration, memory and confidence through innovative learning.</p>
+          <div class="hero-actions">
+            <a href="courses.html" class="btn btn-primary"><i class="fas fa-book-open"></i> Explore Our Classes</a>
+            <a href="contact.html" class="btn btn-outline"><i class="fas fa-user-plus"></i> Enroll Your Child</a>
+          </div>
+        </div>
+        <div class="hero-img-wrap">
+          <img src="assets/img/hero.svg" alt="Happy child learning mental arithmetic with a colorful Abacus at ICMAS Abacus">
+          <div class="hero-stat">
+            <div class="ic"><i class="fas fa-brain"></i></div>
+            <div><strong>Mental Arithmetic</strong><small>Speed · Focus · Confidence</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE ================= -->
+    <section class="features">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Why Choose Us</span>
+          <h2>Why Choose ICMAS Abacus?</h2>
+          <p>Our structured Abacus program is designed to strengthen young minds through proven mental arithmetic techniques delivered in a fun, engaging environment.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal d1">
+            <div class="feature-icon fi-1"><i class="fas fa-bolt"></i></div>
+            <h3>Faster Mental Calculations</h3>
+            <p>Children learn to compute quickly and accurately in their minds, without relying on calculators or paper.</p>
+          </div>
+          <div class="feature-card reveal d2">
+            <div class="feature-icon fi-2"><i class="fas fa-bullseye"></i></div>
+            <h3>Improved Concentration</h3>
+            <p>Focused Abacus practice trains children to concentrate deeply, a skill that benefits all areas of learning.</p>
+          </div>
+          <div class="feature-card reveal d3">
+            <div class="feature-icon fi-3"><i class="fas fa-brain"></i></div>
+            <h3>Stronger Memory Skills</h3>
+            <p>Visualization techniques strengthen both short-term and long-term memory through regular mental practice.</p>
+          </div>
+          <div class="feature-card reveal d4">
+            <div class="feature-icon fi-4"><i class="fas fa-face-smile"></i></div>
+            <h3>Confidence in Mathematics</h3>
+            <p>As skills grow, so does self-belief — children approach math with enthusiasm instead of fear.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT PREVIEW ================= -->
+    <section class="about-preview">
+      <div class="container split">
+        <div class="split-img reveal">
+          <img src="assets/img/about.svg" alt="Children learning Abacus mental arithmetic in an ICMAS Abacus classroom">
+        </div>
+        <div class="split-content reveal d1">
+          <span class="sec-tag">About ICMAS Abacus</span>
+          <h2>Building Brilliant Minds, One Bead at a Time</h2>
+          <p>ICMAS Abacus is an educational institute specializing in mental arithmetic training for children. Our program combines the time-tested Abacus system with modern teaching methods to make learning math an enjoyable and rewarding experience.</p>
+          <p>Mental arithmetic education goes far beyond numbers — it nurtures focus, discipline, memory and creative thinking that stay with children for life.</p>
+          <ul class="check-list">
+            <li><i class="fas fa-circle-check"></i> Child-friendly, structured learning levels</li>
+            <li><i class="fas fa-circle-check"></i> Engaging classroom activities and practice</li>
+            <li><i class="fas fa-circle-check"></i> Individual attention for every learner</li>
+          </ul>
+          <a href="about.html" class="btn btn-royal">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="steps">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">How It Works</span>
+          <h2>How Abacus Learning Works</h2>
+          <p>A simple three-step journey that transforms the way children understand and work with numbers.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card reveal d1">
+            <span class="step-num">1</span>
+            <div class="step-icon"><i class="fas fa-book-open"></i></div>
+            <h3>Learn</h3>
+            <p>Children understand the Abacus system — how each bead represents a value and how numbers are built and broken down with their fingers.</p>
+          </div>
+          <div class="step-card reveal d2">
+            <span class="step-num">2</span>
+            <div class="step-icon"><i class="fas fa-pen-to-square"></i></div>
+            <h3>Practice</h3>
+            <p>Through guided exercises and playful drills, students develop speed and accuracy in addition, subtraction, multiplication and division.</p>
+          </div>
+          <div class="step-card reveal d3">
+            <span class="step-num">3</span>
+            <div class="step-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Visualize</h3>
+            <p>With practice, the physical Abacus becomes a mental image — children perform calculations purely through visualization techniques.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COURSES PREVIEW ================= -->
+    <section class="courses">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Our Programs</span>
+          <h2>Abacus Learning Levels</h2>
+          <p>A structured progression designed to take your child from first beads to full mental mastery. Age groups shown are editable placeholders.</p>
+        </div>
+        <div class="courses-grid">
+          <div class="course-card reveal d1">
+            <span class="course-level"><i class="fas fa-seedling"></i> Foundation</span>
+            <h3>Junior Abacus</h3>
+            <p>The perfect first step — children get familiar with the Abacus, number representation and basic arithmetic concepts through play-based learning.</p>
+            <div class="course-skills">
+              <span>Number Sense</span><span>Basic Addition</span><span>Basic Subtraction</span>
+            </div>
+            <div class="course-age"><i class="fas fa-child"></i> Ages 5–7 (editable)</div>
+            <a href="contact.html" class="btn btn-primary btn-sm">Enroll Now</a>
+          </div>
+          <div class="course-card reveal d2">
+            <span class="course-level"><i class="fas fa-layer-group"></i> Level 1</span>
+            <h3>Elementary Abacus</h3>
+            <p>Students build fluency with multi-digit calculations, strengthen finger technique and begin speed drills to sharpen accuracy and pace.</p>
+            <div class="course-skills">
+              <span>Multi-Digit Addition</span><span>Subtraction</span><span>Speed Drills</span>
+            </div>
+            <div class="course-age"><i class="fas fa-child"></i> Ages 6–9 (editable)</div>
+            <a href="contact.html" class="btn btn-primary btn-sm">Enroll Now</a>
+          </div>
+          <div class="course-card reveal d3">
+            <span class="course-level"><i class="fas fa-rocket"></i> Level 2</span>
+            <h3>Advanced Mental Arithmetic</h3>
+            <p>The mental mastery stage — children visualize the Abacus in their minds and perform complex calculations at remarkable speed.</p>
+            <div class="course-skills">
+              <span>Mental Visualization</span><span>Multiplication</span><span>Division</span>
+            </div>
+            <div class="course-age"><i class="fas fa-child"></i> Ages 8–12 (editable)</div>
+            <a href="contact.html" class="btn btn-primary btn-sm">Enroll Now</a>
+          </div>
+        </div>
+        <div class="more-link reveal">
+          <a href="courses.html" class="btn btn-royal">View All Courses <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Testimonials</span>
+          <h2>What Parents &amp; Students Say</h2>
+          <p>Real experiences from families who have seen their children grow with ICMAS Abacus.</p>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card reveal d1">
+            <i class="fas fa-quote-right quote"></i>
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"My daughter used to dread math homework. After joining ICMAS Abacus, she solves problems mentally and actually enjoys numbers. Her concentration in school has improved too."</p>
+            <div class="testi-person">
+              <div class="testi-avatar ta-1">P</div>
+              <div><strong>Parent Name</strong><small>Parent (placeholder review)</small></div>
+            </div>
+          </div>
+          <div class="testi-card reveal d2">
+            <i class="fas fa-quote-right quote"></i>
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"The teachers make every class fun. I can add and subtract big numbers in my head faster than my friends with calculators. Abacus class is my favorite part of the week!"</p>
+            <div class="testi-person">
+              <div class="testi-avatar ta-2">S</div>
+              <div><strong>Student Name</strong><small>Student, Level 2 (placeholder review)</small></div>
+            </div>
+          </div>
+          <div class="testi-card reveal d3">
+            <i class="fas fa-quote-right quote"></i>
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"We enrolled our son hoping to improve his math scores, but we got so much more — better focus, sharper memory and genuine confidence. The structured levels keep him motivated."</p>
+            <div class="testi-person">
+              <div class="testi-avatar ta-3">P</div>
+              <div><strong>Parent Name</strong><small>Parent (placeholder review)</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="note-wrap reveal">
+          <p class="placeholder-note">These are sample placeholder testimonials — replace them with real parent and student reviews.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta">
+      <div class="cta-box reveal">
+        <h2>Give Your Child the Gift of a Powerful Mind!</h2>
+        <p>Join ICMAS Abacus today and watch your child develop speed, focus and a lifelong love for numbers.</p>
+        <a href="contact.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Enroll Today</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo.svg" alt="ICMAS Abacus logo">
+          <p>ICMAS Abacus is a mental arithmetic education institute dedicated to helping children build calculation speed, concentration, memory and confidence through innovative Abacus-based learning.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook (placeholder)"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram (placeholder)"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube (placeholder)"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp (placeholder)"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+            <li><a href="benefits.html"><i class="fas fa-chevron-right"></i> Benefits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Enroll Now</a></li>
+            <li><a href="benefits.html"><i class="fas fa-chevron-right"></i> Why Abacus?</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone"></i> <span>+00 000 000 0000<br><small>(placeholder — replace with real number)</small></span></li>
+            <li><i class="fas fa-envelope"></i> <span>info@example.com<br><small>(placeholder — replace with real email)</small></span></li>
+            <li><i class="fas fa-location-dot"></i> <span>Your Institute Address,<br>City, Country (placeholder)</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> ICMAS Abacus. All rights reserved. | Designed with care for young minds.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="float-whatsapp" data-whatsapp aria-label="Chat with us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>
